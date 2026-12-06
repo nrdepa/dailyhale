@@ -1,0 +1,132 @@
+# Dailyhale dish catalog. One dish per line:
+#   Dish | Cuisine | Serving | alternate names and spellings (;) | ingredient grams, ingredient grams, ...
+# Ingredients are short keys from INGREDIENTS in build_db.py (or a USDA description).
+# Grams are a typical edible serving as served. Nutrition is computed from USDA values for each ingredient.
+
+# ---------- India: biryani and rice ----------
+Hyderabadi mutton biryani | Indian | 1 plate | hyderabadi gosht biryani; kacchi gosht biryani; mutton biriyani; mutton dum biryani; goat biryani | rice 220, goat 130, yogurt 30, onion 35, oil 10, ghee 10, mint 3, coriander 3, lemon 3, ginger 4, garlic 4
+Hyderabadi chicken biryani | Indian | 1 plate | chicken dum biryani; chicken biriyani; murgh biryani | rice 220, chicken_thigh 140, yogurt 30, onion 35, oil 10, ghee 8, mint 3, coriander 3, lemon 3, ginger 4, garlic 4
+Kolkata mutton biryani | Indian | 1 plate | calcutta biryani; kolkata biriyani | rice 210, goat 110, potato 70, egg 50, onion 25, ghee 12, yogurt 20
+Lucknowi mutton biryani | Indian | 1 plate | awadhi biryani; lucknow biriyani | rice 220, goat 120, yogurt 25, ghee 15, onion 25, milk 20
+Egg biryani | Indian | 1 plate | anda biryani; egg biriyani | rice 220, egg 100, onion 35, oil 12, yogurt 20, tomato 30
+Prawn biryani | Indian | 1 plate | shrimp biryani; prawn biriyani; jhinga biryani | rice 220, shrimp 120, onion 30, oil 12, yogurt 20, tomato 30
+Paneer biryani | Indian | 1 plate | paneer biriyani | rice 220, paneer 90, onion 30, ghee 10, yogurt 25, peas 20
+Mutton pulao | Indian | 1 plate | yakhni pulao; gosht pulao | rice 220, goat 100, ghee 12, onion 30, yogurt 15
+Jeera rice | Indian | 1 bowl | cumin rice | rice 200, ghee 8
+Vegetable pulao | Indian | 1 bowl | veg pulao; pulav | rice 200, peas 30, carrot 30, ghee 10, onion 15
+Lemon rice | Indian | 1 bowl | chitranna; nimmakaya pulihora | rice 200, peanuts 15, oil 10, lemon 10, turmeric 1
+Tamarind rice | Indian | 1 bowl | puliyogare; pulihora; puliodarai | rice 200, tamarind 20, peanuts 15, oil 12
+Curd rice | Indian | 1 bowl | thayir sadam; dahi chawal | rice 180, yogurt 120, oil 3
+Ven pongal | Indian | 1 bowl | khara pongal; pongal | rice 120, moong 60, ghee 15, cashew 8, water 100
+Rajma chawal | Indian | 1 plate | rajma rice | kidney_beans 150, rice 200, tomato 50, onion 30, oil 10
+Dal chawal | Indian | 1 plate | dal rice | lentils 150, rice 200, ghee 8, tomato 20
+
+# ---------- India: curries ----------
+Mutton curry | Indian | 1 bowl | mutton masala; goat curry; gosht curry | goat 150, onion 60, tomato 50, oil 15, yogurt 20, ginger 5, garlic 5
+Mutton keema | Indian | 1 bowl | keema matar; lamb keema; kheema | lamb_mince 150, onion 50, peas 40, tomato 40, oil 12
+Haleem | Indian | 1 bowl | hyderabadi haleem; mutton haleem | goat 100, bulgur 120, lentils 60, ghee 15, onion 30
+Nihari | Indian | 1 bowl | mutton nihari; nalli nihari | goat 150, ghee 20, maida 10, onion 30, water 150
+Chicken vindaloo | Indian | 1 bowl | vindaloo | chicken_thigh 150, onion 50, tomato 40, oil 15, potato 60
+Chettinad chicken | Indian | 1 bowl | chicken chettinad | chicken_thigh 150, coconut 20, onion 50, tomato 40, oil 15
+Chicken 65 | Indian | 1 plate | chicken sixty five | chicken_fried 150, oil 10, yogurt 10
+Chicken tikka | Indian | 6 pieces | murgh tikka | chicken_breast 150, yogurt 20, oil 5, lemon 5
+Kadai paneer | Indian | 1 bowl | karahi paneer | paneer 120, pepper 60, onion 40, tomato 60, oil 12
+Shahi paneer | Indian | 1 bowl | paneer makhani | paneer 120, cream 40, yogurt 30, cashew 15, onion 30, butter 10
+Paneer tikka | Indian | 6 pieces | paneer tikka masala dry | paneer 150, yogurt 20, pepper 40, onion 30, oil 8
+Malai kofta | Indian | 1 bowl | kofta curry | paneer 60, potato 60, cream 40, cashew 15, tomato_sauce 60, oil 15
+Dal makhani | Indian | 1 bowl | maa ki dal; black dal | urad 120, kidney_beans 40, butter 15, cream 25, tomato_sauce 40
+Chana dal | Indian | 1 bowl | chana daal | chickpeas 180, ghee 8, onion 20, tomato 30
+Moong dal | Indian | 1 bowl | mung dal; moong daal | moong 200, ghee 8, tomato 20
+Toor dal | Indian | 1 bowl | arhar dal; tuvar dal; pappu | toor 200, ghee 8, tomato 25, onion 15
+Rasam | Indian | 1 bowl | saaru; chaaru | tomato 80, tamarind 10, toor 30, water 150, ghee 3
+Avial | Indian | 1 bowl | aviyal | carrot 40, potato 40, eggplant 40, coconut 25, yogurt 30, coconut_oil 8
+Kerala fish curry | Indian | 1 bowl | meen curry; goan fish curry; fish moilee | pomfret 150, coconut_milk 80, tamarind 10, oil 10, onion 30
+Egg bhurji | Indian | 1 plate | anda bhurji; masala scrambled eggs | egg_scrambled 100, onion 30, tomato 30, oil 8, chili 3
+Baingan bharta | Indian | 1 bowl | baingan ka bharta; vankaya pachadi | eggplant 250, onion 40, tomato 50, oil 12
+Bhindi masala | Indian | 1 bowl | okra fry; bhindi fry | okra 200, onion 40, tomato 30, oil 15
+Aloo matar | Indian | 1 bowl | aloo mutter | potato 150, peas 80, tomato 50, onion 30, oil 12
+Aloo gobi masala | Indian | 1 bowl | gobi aloo | potato 120, cauliflower 120, onion 30, tomato 40, oil 12, turmeric 1
+Fish fry | Indian | 2 pieces | tawa fish fry; meen varuval | fish 150, rice_flour 10, oil 15
+
+# ---------- India: breads and breakfast ----------
+Butter naan | Indian | 1 naan | butter nan | naan 90, butter 10
+Garlic naan | Indian | 1 naan | garlic nan | naan 90, butter 8, garlic 5
+Tandoori roti | Indian | 1 roti | tandoori chapati | roti_wheat 50
+Chapati | Indian | 1 chapati | roti; phulka; fulka | chapati 40
+Aloo paratha | Indian | 1 paratha | potato paratha; alu paratha | paratha 80, potato 60, ghee 8
+Paneer paratha | Indian | 1 paratha | paneer parantha | paratha 80, paneer 40, ghee 8
+Thepla | Indian | 2 thepla | methi thepla | atta 40, oil 8, yogurt 10
+Puri bhaji | Indian | 1 plate | poori bhaji; poori masala | puri 60, potato 120, oil 8, onion 20
+Idli sambar | Indian | 3 idli with sambar | idli sambhar | Idli 120, Sambar 200, coconut 20
+Rava dosa | Indian | 1 dosa | sooji dosa | semolina 30, rice_flour 30, oil 15, water 60
+Onion uttapam | Indian | 1 uttapam | uthappam; utappam | rice_flour 50, urad 20, onion 30, tomato 20, oil 10, water 60
+Appam with vegetable stew | Indian | 2 appam with stew | palappam; appam ishtu | rice_flour 60, coconut_milk 100, water 40, potato 60, carrot 30
+Masala omelette | Indian | 2 eggs | anda omelette | egg_scrambled 100, onion 20, oil 8, chili 3
+Dhokla | Indian | 4 pieces | khaman dhokla | besan 60, yogurt 30, oil 5, water 40, sugar 5
+
+# ---------- India: street food and snacks ----------
+Vada pav | Indian | 1 vada pav | wada pav | pav 50, potato 80, besan 15, oil 15
+Pani puri | Indian | 6 pieces | golgappa; puchka; gol gappe | puri 30, potato 40, chickpeas 30, tamarind 10, water 60
+Aloo tikki | Indian | 2 tikki | potato patties | potato 120, peas 20, oil 15, maida 10
+Misal pav | Indian | 1 plate | misal | moong 120, onion 30, oil 15, pav 60, potato 30
+Gobi manchurian | Indo-Chinese | 1 plate | cauliflower manchurian | cauliflower 150, maida 25, oil 20, soy 10, ketchup 15
+Chilli chicken | Indo-Chinese | 1 plate | chili chicken | chicken_fried 150, pepper 40, onion 30, soy 10, oil 10
+Veg hakka noodles | Indo-Chinese | 1 plate | hakka noodles; chow mein indian | noodles 200, cabbage 40, carrot 30, pepper 30, soy 10, oil 12
+Chicken kathi roll | Indian | 1 roll | kati roll; frankie | paratha 80, chicken_thigh 100, onion 30, egg_scrambled 50, oil 8
+
+# ---------- India: sweets and drinks ----------
+Gulab jamun | Indian | 2 pieces | gulab jamoon | milk_powder 20, maida 10, oil 10, sugar 30, water 20
+Jalebi | Indian | 2 pieces | jilebi; zalebi | maida 20, oil 10, sugar 25
+Rasgulla | Indian | 2 pieces | rosogolla; rasagola | cottage 40, sugar 25, water 40
+Rice kheer | Indian | 1 bowl | payasam; chawal ki kheer | milk 200, rice 30, sugar 20, cashew 5, cardamom 1
+Gajar halwa | Indian | 1 bowl | carrot halwa; gajar ka halwa | carrot 150, milk 100, sugar 25, ghee 15, cashew 8
+Sooji halwa | Indian | 1 bowl | rava kesari; sheera | semolina 40, ghee 20, sugar 30, water 80
+Kulfi | Indian | 1 kulfi | malai kulfi | milk 120, cream 30, sugar 15
+Rasmalai | Indian | 2 pieces | ras malai | cottage 50, milk 100, sugar 20
+Sweet lassi | Indian | 1 glass | lassi | yogurt 200, sugar 20, milk 50
+Chaas | Indian | 1 glass | buttermilk; mattha; majjiga | yogurt 100, water 150
+Filter coffee | Indian | 1 cup | south indian filter coffee; kaapi | milk 100, coffee 60, sugar 8
+Cucumber raita | Indian | 1 bowl | raita | yogurt 120, cucumber 40, onion 10
+
+# ---------- Asia ----------
+Nasi goreng | Indonesian | 1 plate | indonesian fried rice | rice 250, egg_fried 46, chicken_thigh 60, soy 15, oil 15, shrimp 30
+Beef rendang | Indonesian | 1 bowl | rendang | beef_mince 150, coconut_milk 80, onion 30, oil 10
+Chicken adobo | Filipino | 1 plate | adobong manok | chicken_thigh 180, soy 20, oil 8, garlic 8, sugar 5
+Pancit | Filipino | 1 plate | pancit bihon; pancit canton | rice_noodles 200, chicken_breast 60, cabbage 40, carrot 20, soy 15, oil 10
+Laksa | Malaysian | 1 bowl | curry laksa | rice_noodles 150, coconut_milk 120, shrimp 60, tofu 40, water 150, oil 8
+Jjajangmyeon | Korean | 1 bowl | jajangmyeon; black bean noodles | noodles 220, pork 60, onion 50, soy 20, oil 15, sugar 8
+Pork gyoza | Japanese | 6 pieces | potstickers; jiaozi; pork dumplings | maida 50, pork_mince 60, cabbage 30, oil 8
+Peking duck | Chinese | 1 serving | beijing duck | duck 150, maida 30, hoisin 15, cucumber 20
+
+# ---------- Middle East and Africa ----------
+Chicken kabsa | Middle Eastern | 1 plate | kabsa; machboos | rice 220, chicken_thigh 150, tomato 40, onion 30, oil 15, raisins 10
+Chicken mandi | Middle Eastern | 1 plate | mandi | rice 220, chicken_thigh 180, oil 10
+Mansaf | Middle Eastern | 1 plate | | rice 200, goat 150, yogurt 80
+Couscous with chicken and vegetables | African | 1 plate | couscous royale | couscous 200, chicken_thigh 100, chickpeas 40, carrot 40, oil 10
+Bunny chow | African | 1 quarter loaf | durban curry | bread_white 120, chicken_thigh 100, potato 60, onion 30, oil 10
+Egusi soup | African | 1 bowl | egusi | pumpkin_seeds 40, spinach 80, beef_mince 80, palm_oil 15, water 150
+Suya | African | 1 serving | beef suya | beef_steak 150, peanuts 20, oil 5
+Ugali | African | 1 portion | nshima; sadza; pap | cornmeal 70, water 180
+
+# ---------- Americas and Europe ----------
+Tacos al pastor | Mexican | 3 tacos | al pastor | tortilla_corn 60, pork 90, pineapple 20, onion 15, coriander 3
+Pupusa | Latin American | 1 pupusa | pupusas | masa 70, mozzarella 30, black_beans 30, oil 5
+Poutine | Canadian | 1 serving | | fries 150, cheddar 50, gravy 60
+Fish and chips | British | 1 serving | fish n chips | cod 150, maida 20, oil 25, fries 150
+Full English breakfast | British | 1 plate | fry up; english breakfast | egg_fried 46, bacon 20, sausage 50, baked_beans 100, bread_white 30, butter 5, mushrooms 30, tomato 50
+Chicken schnitzel | European | 1 schnitzel | schnitzel | chicken_fried 150, maida 15, oil 15
+Ratatouille | French | 1 bowl | | eggplant 80, zucchini 80, pepper 50, tomato 80, oil 15
+
+# ---------- Extra names for existing dishes ----------
+= Butter chicken | murgh makhani; makhani chicken; chicken makhani
+= Chicken tikka masala | tikka masala
+= Chana masala | chole; chhole; chickpea curry
+= Paneer butter masala | paneer makhani masala
+= Dal tadka | dal fry; tadka dal; yellow dal
+= Masala dosa | masala dosai
+= Lamb rogan josh | rogan josh; mutton rogan josh
+= Rajma (kidney bean curry) | rajma; rajmah
+= Mango lassi | aam lassi
+= Masala chai | chai; indian tea; cutting chai
+= Chole bhature | chole bhatura; chana bhatura
+= Pav bhaji | paav bhaji
