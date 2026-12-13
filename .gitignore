@@ -5,3 +5,5 @@ DerivedData/
 xcuserdata/
 Tools/build-db/.cache/
 __pycache__/
+.agents/
+skills-lock.json
